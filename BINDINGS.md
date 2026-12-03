@@ -41,10 +41,10 @@ SPACE | `SPACE`
 ENTER | `ENTER`
 BACKSPACE | `BACKSPACE`
 ~ | `~`
-1 | `1`
-2 | `2`
-3 | `3`
-4 | `4`
+1 | ``
+2 | ``
+3 | ``
+4 | ``
 5 | `5`
 6 | `6`
 7 | `7`
@@ -96,10 +96,10 @@ HOME | `HOME`
 END | `END`
 PAGE-UP | `PAGE-UP`
 PAGE-DOWN | `PAGE-DOWN`
-UP | `UP`
-DOWN | `DOWN`
-LEFT | `LEFT`
-RIGHT | `RIGHT`
+UP | `1`
+DOWN | `2`
+LEFT | `3`
+RIGHT | `4`
 NUM-LOCK | `NUM-LOCK`
 NUMPAD 0 | `NUMPAD0`
 NUMPAD 1 | `NUMPAD1`
